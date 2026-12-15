@@ -1,0 +1,19 @@
+{
+  "name": "playwrightproject_ts",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.5"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "playwright": "^1.65.2",
+    "xlsx": "^0.18.5"
+  }
+}

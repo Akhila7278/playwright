@@ -1,0 +1,16 @@
+[
+{
+    "tcid":"TC001",
+    "uid":"Admin",
+    "pwd":"xyz"
+},
+{
+    "tcid":"TC002",
+    "uid":"xyz",
+    "pwd":"Qedge123!@#"
+},
+{
+    "tcid":"TC003",
+    "uid":"abc",
+    "pwd":"xyz"
+}]
